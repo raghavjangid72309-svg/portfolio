@@ -22,7 +22,6 @@ Then open http://localhost:8137.
 - **Text on the page** (intro statement, about, contact rows): [`index.html`](index.html).
 - **Colors and type:** the tokens at the top of [`styles.css`](styles.css).
 - **Your photo:** save it as `assets/portrait.jpg` and set `portrait: 'assets/portrait.jpg'` in `main.js`.
-- **LinkedIn:** uncomment the LinkedIn row in the footer of `index.html` and paste your URL.
 
 ## Deploying
 
