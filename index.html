@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Raghav Jangid — AI/ML Developer</title>
+  <meta name="description" content="Raghav Jangid is a first-year computer science student who builds AI-powered apps and full-stack products.">
+  <meta name="theme-color" content="#e9e9e6">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='22' fill='%23111214'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/uncut-sans@5.2.5/400.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/uncut-sans@5.2.5/500.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/uncut-sans@5.2.5/600.css">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Apply the saved theme and motion setting before first paint.
+    (function () {
+      var d = document.documentElement;
+      try {
+        if (localStorage.getItem('rj-theme') === 'dark') d.dataset.theme = 'dark';
+        var m = localStorage.getItem('rj-motion');
+        if (m === 'off' || (m === null && matchMedia('(prefers-reduced-motion: reduce)').matches)) d.classList.add('still');
+      } catch (e) {}
+      d.classList.add('js');
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="head" id="head">
+    <a class="brand" href="#top" aria-label="Raghav Jangid, back to top">Raghav<br>Jangid</a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#playground">Playground</a>
+      <a href="#contact">Contact</a>
+      <button class="motion" id="motionBtn" type="button" aria-pressed="true">Motion <span class="sw" aria-hidden="true"><i></i></span></button>
+    </nav>
+  </header>
+
+  <button class="pill" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">
+    <span class="pill-label">Menu</span>
+    <span class="pill-icon" aria-hidden="true"><i></i><i></i></span>
+  </button>
+
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Site menu" hidden>
+    <nav class="menu-links" aria-label="Menu">
+      <a href="#work"><small>01</small><span>Work</span></a>
+      <a href="#about"><small>02</small><span>About</span></a>
+      <a href="#playground"><small>03</small><span>Playground</span></a>
+      <a href="#contact"><small>04</small><span>Contact</span></a>
+    </nav>
+    <div class="menu-foot">
+      <a href="mailto:raghavjangid72309@gmail.com">raghavjangid72309@gmail.com</a>
+      <a href="https://github.com/raghavjangid72309-svg" target="_blank" rel="noopener">GitHub ↗</a>
+      <button class="motion" id="motionBtn2" type="button" aria-pressed="true">Motion <span class="sw" aria-hidden="true"><i></i></span></button>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- HERO ------------------------------------------------------------ -->
+    <section class="pool" id="top" aria-labelledby="heroTitle">
+      <h1 class="sr-only" id="heroTitle">Raghav Jangid, computer science student and AI/ML developer who builds real-world products</h1>
+      <canvas class="ink" id="inkTop" aria-hidden="true"></canvas>
+      <div class="over">
+        <div class="hero-role" aria-hidden="true"><p class="role" id="role">AI/ML Developer</p></div>
+        <div class="pool-foot">
+          <span class="hero-who">CS student &amp; AI/ML developer<br>Building real-world products</span>
+          <span class="hint" aria-hidden="true">
+            <span class="hint-mouse">Move to stir the <span class="t-ink">ink</span><span class="t-dark">champagne</span>. Click to drop more.</span>
+            <span class="hint-touch">Tap to drop some <span class="t-ink">ink</span><span class="t-dark">champagne</span>.</span>
+          </span>
+          <a class="arrow-dn" href="#intro">Scroll <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1v12M2 8l5 5 5-5"/></svg></a>
+        </div>
+      </div>
+      <div class="ball-wrap">
+        <span class="paper-back">Back to paper</span>
+        <button class="ball" type="button" data-theme-toggle aria-label="Switch to champagne (dark) theme"><i></i><b></b></button>
+      </div>
+    </section>
+
+    <!-- INTRO STATEMENT ------------------------------------------------- -->
+    <section class="intro" id="intro" aria-label="Introduction">
+      <div class="intro-pin">
+        <p class="statement" id="statement">I build AI-powered apps and full-stack products that people can actually use. Right now I’m a first-year computer science student, turning hackathon ideas into working software.</p>
+        <span class="progress" id="introBar" aria-hidden="true"><i></i></span>
+      </div>
+    </section>
+
+    <!-- SELECTED WORK --------------------------------------------------- -->
+    <section class="work" id="work" aria-labelledby="workTitle">
+      <div class="w-stage" id="wStage">
+        <canvas class="w-gl" id="workGl" aria-hidden="true"></canvas>
+        <div class="w-top">
+          <p class="label">Selected work</p>
+          <p class="w-count" aria-hidden="true"><span id="wNum">01</span> / <span id="wTot">05</span></p>
+          <p class="sr-only" id="wLive" aria-live="polite"></p>
+        </div>
+        <div class="w-copy">
+          <h3 class="w-title" id="wTitle"></h3>
+          <p class="w-meta" id="wMeta"></p>
+          <p class="w-line" id="wLine"></p>
+          <a class="w-cta" id="wCta" href="#">View project <i aria-hidden="true">→</i></a>
+        </div>
+        <a class="w-frame" id="wFrame" href="#" aria-label="Open project" draggable="false"></a>
+        <p class="w-hint" aria-hidden="true">Move over the picture to stir the water</p>
+        <ol class="w-index" id="wIndex" aria-label="Projects"></ol>
+      </div>
+      <div class="w-list" id="wList">
+        <div class="w-list-head">
+          <p class="label">Selected work</p>
+          <h2 id="workTitle">Selected work</h2>
+          <p>AI tools, campus and productivity apps, and the hackathon builds in between.</p>
+        </div>
+        <div class="w-cards" id="wCards"></div>
+      </div>
+    </section>
+
+    <!-- PLAYGROUND ------------------------------------------------------ -->
+    <section class="play" id="playground" aria-labelledby="playTitle">
+      <p class="label">Playground</p>
+      <div class="play-head">
+        <h2 id="playTitle">More builds</h2>
+        <p>Hackathon projects and experiments. Some are still on my laptop; the ones with code online link out.</p>
+      </div>
+      <ol class="rows" id="playRows"></ol>
+    </section>
+
+    <!-- MARQUEE --------------------------------------------------------- -->
+    <div class="marquee" aria-label="Skills: AI and machine learning, Python, full-stack, Next.js, TypeScript, Supabase, hackathons">
+      <div class="mq-track" id="mqTrack" aria-hidden="true"></div>
+    </div>
+
+    <!-- ABOUT ----------------------------------------------------------- -->
+    <section class="about" id="about" aria-labelledby="aboutTitle">
+      <p class="label">About</p>
+      <div class="hello" id="hello">
+        <canvas class="tray" id="tray" aria-hidden="true"></canvas>
+        <h2 class="hi" id="aboutTitle"><span class="hi-1">Hi, I’m</span> <span class="hi-2">Raghav.</span></h2>
+      </div>
+      <p class="tray-hint" aria-hidden="true"><span class="hint-mouse">Stir the tray. It develops again.</span><span class="hint-touch">Drag across the tray. It develops again.</span></p>
+      <div class="about-cols">
+        <p class="about-main">I’m a first-year computer science student interested in AI, machine learning and software that solves real problems. Most of what I build starts as a hackathon idea or something I wanted fixed, and I keep going until it works for real people. I mostly work in Next.js, TypeScript and Python, with Supabase or Firebase underneath.</p>
+        <div class="about-side">
+          <p>When I’m not in class, I’m usually at a hackathon, picking up a new tool, or turning a half-finished idea into an app someone can use.</p>
+          <div class="btns">
+            <a class="btn" href="mailto:raghavjangid72309@gmail.com">Email <span aria-hidden="true">↗</span></a>
+            <a class="btn" href="https://github.com/raghavjangid72309-svg" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CONTACT / FOOTER -------------------------------------------------- -->
+  <footer class="foot" id="contact" aria-labelledby="connectTitle">
+    <canvas class="ink" id="inkFoot" aria-hidden="true"></canvas>
+    <div class="foot-top">
+      <span class="brand">Raghav<br>Jangid</span>
+      <a class="to-top" href="#top">Back to top ↑</a>
+    </div>
+    <h2 class="connect" id="connectTitle"><span class="c-1">Let’s</span> <span class="c-2">connect!</span></h2>
+    <ul class="contact-rows">
+      <li>
+        <span class="cr-k">Email</span>
+        <span class="cr-v">raghavjangid72309@gmail.com</span>
+        <button class="btn sm" type="button" data-copy="raghavjangid72309@gmail.com">Copy</button>
+      </li>
+      <li>
+        <span class="cr-k">GitHub</span>
+        <span class="cr-v">github.com/raghavjangid72309-svg</span>
+        <a class="btn sm" href="https://github.com/raghavjangid72309-svg" target="_blank" rel="noopener">Open <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+      </li>
+      <!-- Add your LinkedIn: uncomment and paste your profile URL.
+      <li>
+        <span class="cr-k">LinkedIn</span>
+        <span class="cr-v">linkedin.com/in/your-handle</span>
+        <a class="btn sm" href="https://www.linkedin.com/in/your-handle" target="_blank" rel="noopener">Open <span aria-hidden="true">↗</span></a>
+      </li>
+      -->
+    </ul>
+    <div class="ball-wrap foot-ball">
+      <span class="paper-back">Back to paper</span>
+      <button class="ball" type="button" data-theme-toggle aria-label="Switch to champagne (dark) theme"><i></i><b></b></button>
+    </div>
+    <div class="foot-bottom">
+      <span>CS student · AI/ML</span>
+      <span class="foot-hint">One more stir before you go?</span>
+      <span>© 2026</span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
